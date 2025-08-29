@@ -1,0 +1,10 @@
+﻿services:
+  webapplication1:
+    image: api_studies_di
+    build:
+      context: .
+      dockerfile: WebApplication1/Dockerfile
+    container_name: api_injection_dependency
+    ports:
+      - "8080:8080"
+
