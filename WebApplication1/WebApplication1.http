@@ -1,0 +1,6 @@
+@WebApplication1_HostAddress = http://localhost:5151
+
+GET {{WebApplication1_HostAddress}}/api/v1/order/finishOrder
+Accept: application/json
+
+###

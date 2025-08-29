@@ -1,0 +1,55 @@
+### .NET Core / .NET 8 ###
+# Build results
+bin/
+obj/
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.userprefs
+
+# Rider / JetBrains
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# Test results
+TestResult*/
+*.coverage
+*.coveragexml
+
+# Auto-generated files
+Generated*/ 
+launchSettings.json # ⚠️ contém configs locais (portas, perfis etc.)
+
+### Dependências ###
+# Pacotes do NuGet são restaurados via dotnet restore
+*.nupkg
+packages/
+
+# Node (caso tenha front integrado)
+node_modules/
+npm-debug.log
+
+### Docker ###
+# Dados do container
+docker-compose.override.yml
+docker-compose.override.yaml
+compose.generated.override.yml
+.docker/
+*.env # ⚠️ arquivos de variáveis de ambiente (não versionar!)
+
+### Sistema operacional ###
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# Linux
+*~
